@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Scraper</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Video Scraper</h1>
+            <p class="subtitle">Extract data with one click</p>
+        </header>
+
+        <main>
+            <div class="action-buttons">
+                <button id="extract-btn">Extract Video Info</button>
+                <button id="scroll-comments-btn">Auto-Scroll Comments</button>
+            </div>
+
+            <div id="status" class="status">Ready...</div>
+
+            <div id="results" class="results-container hidden">
+                <div class="video-meta">
+                    <h2 id="video-title">Title Loading...</h2>
+                    <div class="stats">
+                        <span id="view-count">Views: 0</span>
+                        <span id="like-count">Likes: 0</span>
+                    </div>
+                </div>
+                <div class="comments-section">
+                    <h3>Comments (<span id="comment-count">0</span>)</h3>
+                    <ul id="comment-list"></ul>
+                </div>
+                <div class="export-actions">
+                    <button id="export-json" class="secondary">Export JSON</button>
+                    <button id="export-csv" class="secondary">Export CSV</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>

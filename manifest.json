@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Video Data Scraper",
+  "version": "1.0",
+  "description": "Extract comments, likes, views, and more from Bilibili and YouTube.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.bilibili.com/*",
+    "https://*.youtube.com/*"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.bilibili.com/video/*",
+        "https://*.youtube.com/watch*"
+      ],
+      "js": ["content-scripts/scraper.js"]
+    }
+  ]
+}
